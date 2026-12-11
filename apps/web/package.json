@@ -8,12 +8,12 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@aws-sdk/client-bedrock-runtime": "3.1176.0",
-    "@aws-sdk/credential-provider-web-identity": "3.972.91",
+    "@aws-sdk/client-bedrock-runtime": "3.1178.0",
+    "@aws-sdk/credential-provider-web-identity": "3.972.92",
     "@sentry/nextjs": "10.76.2",
     "@supabase/ssr": "0.12.7",
     "@supabase/supabase-js": "2.119.2",
-    "@vercel/functions": "3.11.3",
+    "@vercel/functions": "3.11.4",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@types/node": "24.19.1",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "typescript": "6.0.3"
   }
