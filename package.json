@@ -32,7 +32,7 @@
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "supabase": "2.121.0",
+    "supabase": "3.4.0",
     "typescript": "6.0.3",
     "unpdf": "1.9.1",
     "vercel": "64.5.0",
