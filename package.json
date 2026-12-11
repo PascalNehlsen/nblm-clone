@@ -34,7 +34,7 @@
     "react-dom": "19.3.1",
     "supabase": "2.121.0",
     "typescript": "6.0.3",
-    "unpdf": "1.9.1",
+    "unpdf": "2.2.3",
     "vercel": "64.5.0",
     "vitest": "5.1.1"
   }
