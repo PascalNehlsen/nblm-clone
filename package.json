@@ -18,24 +18,24 @@
     "db:stop": "supabase stop"
   },
   "devDependencies": {
-    "@aws-sdk/client-bedrock-runtime": "3.1176.0",
-    "@aws-sdk/credential-provider-web-identity": "3.972.91",
-    "@playwright/test": "1.65.1",
+    "@aws-sdk/client-bedrock-runtime": "3.1189.0",
+    "@aws-sdk/credential-provider-web-identity": "3.972.94",
+    "@playwright/test": "1.66.0",
     "@supabase/ssr": "0.12.7",
-    "@supabase/supabase-js": "2.119.2",
+    "@supabase/supabase-js": "2.120.0",
     "@types/node": "24.19.1",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vercel/functions": "3.11.3",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.4.6",
-    "next": "16.4.6",
+    "eslint-config-next": "16.5.1",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "supabase": "2.121.0",
     "typescript": "6.0.3",
     "unpdf": "1.9.1",
     "vercel": "64.5.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
